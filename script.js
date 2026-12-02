@@ -1,2 +1,2 @@
-// Pequenas melhorias progressivas: ano automático no console para facilitar manutenção.
-document.documentElement.classList.add("js-ready");
+// Atualiza automaticamente o ano do rodapé.
+document.getElementById("year").textContent = new Date().getFullYear();

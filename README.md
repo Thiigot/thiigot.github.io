@@ -1,23 +1,28 @@
-# Thiago Vieira — Página pessoal
+# Thiago Vieira — Portfólio pessoal
 
-Site estático em HTML, CSS e JavaScript, pronto para publicar no GitHub Pages.
+Versão com estética mais profissional, paleta escura neutra e foto de perfil circular.
 
-## Arquivos
-- `index.html`: conteúdo e links
-- `style.css`: layout responsivo e identidade visual
-- `script.js`: melhorias progressivas
+## Estrutura
+- `index.html` — conteúdo, redes sociais e projetos
+- `style.css` — estilos e layout responsivo
+- `script.js` — ano automático no rodapé
+- `assets/profile.jpg` — coloque aqui sua foto
 
-## Publicar no GitHub Pages
-1. Crie um repositório no GitHub (por exemplo, `thiigot.github.io`).
-2. Envie os três arquivos para a raiz do repositório.
-3. No GitHub, abra **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha a branch `main` e a pasta `/ (root)`, depois salve.
-6. Aguarde a publicação. O endereço ficará em `https://thiigot.github.io/` se o repositório tiver esse nome.
+## Adicionar sua foto
+1. Escolha uma foto sua quadrada (JPG ou PNG).
+2. Renomeie para `profile.jpg`.
+3. Coloque dentro da pasta `assets`.
+4. Envie a pasta `assets` junto com os demais arquivos para a raiz do repositório.
 
-## Personalizar
-- Edite os textos e URLs em `index.html`.
-- Altere cores, fontes, espaçamentos e efeitos em `style.css`.
-- O avatar atual usa as iniciais `TV`; substitua o bloco `.avatar` por uma imagem, se desejar.
+A foto será recortada automaticamente em uma moldura redonda. Se ainda não houver foto, o site mostra temporariamente as iniciais TV.
 
-Os links de redes sociais abrem em nova aba. O botão de e-mail usa `mailto:`.
+## Publicar/atualizar no GitHub Pages
+Copie os arquivos para a raiz do repositório `thiigot.github.io` e execute:
+
+```bash
+git add .
+git commit -m "Refine personal portfolio design"
+git push
+```
+
+O GitHub Pages fará o deploy automaticamente.
